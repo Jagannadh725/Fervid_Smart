@@ -1,0 +1,8 @@
+../Core/Src/OTA_Upload.c:50:6:Clear_UART_Buffer	24	static
+../Core/Src/OTA_Upload.c:64:19:OTA_Download_And_Flash	16	static
+../Core/Src/OTA_Upload.c:124:11:OTA_Receiving_Chunk	40	static
+../Core/Src/OTA_Upload.c:250:26:OTA_Flash_Write_Data	56	static
+../Core/Src/OTA_Upload.c:347:7:OTA_Send_Resp	32	static
+../Core/Src/OTA_Upload.c:383:26:OTA_Process_Data	144	static
+../Core/Src/OTA_Upload.c:639:20:OTA_Write_cfg_to_flash	56	static
+../Core/Src/OTA_Upload.c:705:6:load_new_app	96	static

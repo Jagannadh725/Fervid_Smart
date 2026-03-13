@@ -1,0 +1,22 @@
+{
+    "configurations": [
+        {
+            "name": "Win32",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "C:/Users/fervi/OneDrive/Documents/Arduino/libraries/MODIFIEDSD/**",
+                "C:/Users/fervi/AppData/Local/Arduino15/packages/arduino/hardware/avr/1.8.6/cores/arduino/**"
+            ],
+            "defines": [
+                "_DEBUG",
+                "UNICODE",
+                "_UNICODE"
+            ],
+            "cStandard": "c11",
+            "cppStandard": "gnu++14",
+            "intelliSenseMode": "windows-gcc-x86",
+            "compilerPath": "C:/Users/fervi/AppData/Local/Arduino15/packages/arduino/tools/avr-gcc/7.3.0-atmel3.6.1-arduino7/bin/avr-ar.exe"
+        }
+    ],
+    "version": 4
+}

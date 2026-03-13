@@ -1,0 +1,19 @@
+../Drivers/STM32WLxx_HAL_Driver/Inc/stm32wlxx_ll_bus.h:449:22:LL_AHB2_GRP1_EnableClock	1
+../Drivers/Radio/FLoRa api.c:36:6:FLoRa_GetRTC_BKPR	1
+../Drivers/Radio/FLoRa api.c:47:6:FLoRa_SetRTC_BKPR	3
+../Drivers/Radio/FLoRa api.c:69:6:FLoRa_Enter_Standby_Mode	2
+../Drivers/Radio/FLoRa api.c:89:6:FLoRa_AES_Init	2
+../Drivers/Radio/FLoRa api.c:114:6:FLoRa_Decrypt16Bytes	2
+../Drivers/Radio/FLoRa api.c:145:6:FLoRa_Encrypt16Bytes	2
+../Drivers/Radio/FLoRa api.c:180:6:FLoRa_GPIO_Init_Rf	1
+../Drivers/Radio/FLoRa api.c:237:6:FLoRa_Init	1
+../Drivers/Radio/FLoRa api.c:393:6:FLoRa_AKT_Init	1
+../Drivers/Radio/FLoRa api.c:550:6:FLoRa_DioIrq	13
+../Drivers/Radio/FLoRa api.c:600:6:FLoRa_ClearActiveStatus	1
+../Drivers/Radio/FLoRa api.c:610:12:FLoRa_GetActiveStatus	1
+../Drivers/Radio/FLoRa api.c:620:6:FLoRA_CAD	1
+../Drivers/Radio/FLoRa api.c:637:6:FLoRa_Tx	1
+../Drivers/Radio/FLoRa api.c:657:6:FLoRa_Rx	1
+../Drivers/Radio/FLoRa api.c:678:6:FLoRa_GetRxPayload	2
+../Drivers/Radio/FLoRa api.c:696:13:WakeUpPinConfiguration	10
+../Drivers/Radio/FLoRa api.c:756:1:__io_putchar	1

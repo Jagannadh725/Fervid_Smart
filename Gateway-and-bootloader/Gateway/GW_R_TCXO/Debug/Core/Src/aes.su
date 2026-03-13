@@ -1,0 +1,5 @@
+../Drivers/STM32WLxx_HAL_Driver/Inc/stm32wlxx_ll_bus.h:634:22:LL_AHB3_GRP1_EnableClock	24	static
+../Drivers/STM32WLxx_HAL_Driver/Inc/stm32wlxx_ll_bus.h:720:22:LL_AHB3_GRP1_DisableClock	16	static
+../Core/Src/aes.c:32:6:MX_AES_Init	8	static
+../Core/Src/aes.c:60:6:HAL_CRYP_MspInit	16	static
+../Core/Src/aes.c:76:6:HAL_CRYP_MspDeInit	16	static
